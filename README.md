@@ -16,7 +16,6 @@ Java control software for a mecanum-drive **FIRST Tech Challenge** robot, writte
 - [Visuals & Demos](#visuals--demos)
 - [Installation & Usage](#installation--usage)
 - [Outcome](#outcome)
-- [Reflections](#reflections)
 - [License](#license)
 - [Citations](#citations)
 
@@ -148,16 +147,6 @@ These files are meant to be pasted into **OnBot Java**, not built as a desktop a
 - A demo-ready autonomous sequence for cone pick-and-place
 - AprilTag telemetry so drivers can verify camera pose on the field
 - Internship deliverable: software for a five-person build team’s live FTC-style demo
-
-## Reflections
-
-**Encoders first, vision second.** Autonomous driving used measured inches via encoder ticks so the demo path was predictable on a known arena. AprilTags were wired for localization feedback, not closed-loop path correction—honest about what guided the robot.
-
-**Separate test OpModes.** ServoTest and AprilTag as their own programs made hardware bring-up safer: tune the arm without the chassis moving, and prove the camera before trusting Auto telemetry.
-
-**OnBot Java tradeoffs.** Fast iteration on the Control Hub without a full Android Studio project. The cost is less desktop tooling and careful attention to config names and file/class matching.
-
-**Team context.** One programmer, five builders, one demo—not a scored competition entry. The code is scoped to what the internship demo needed: drive, place cones, and show vision.
 
 Feedback is welcome via a [GitHub issue](https://github.com/Kpatel1013/cone-crusaders-ftc-robot/issues) or [LinkedIn](https://www.linkedin.com/in/keshavpatel13). Thanks for reading.
 
