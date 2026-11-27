@@ -17,7 +17,6 @@ Java control software for a mecanum-drive **FIRST Tech Challenge** robot, writte
 - [Installation & Usage](#installation--usage)
 - [Outcome](#outcome)
 - [Reflections](#reflections)
-- [Next Steps](#next-steps)
 - [License](#license)
 - [Citations](#citations)
 
@@ -76,17 +75,6 @@ Driver Station / Gamepad
 | `AutoOpMode.Java` | Encoder-based autonomous cone sequence |
 | `AprilTag.java` | Standalone AprilTag detection / telemetry |
 | `ServoTest.java` | Arm and gripper calibration only |
-
-### Demo photos
-
-If you have photos or a short clip from the internship arena demo (robot on the field, Driver Station, cone pick/place), drop them in `docs/screenshots/` and link them here—for example:
-
-```markdown
-![TeleOp on the demo field](docs/screenshots/teleop-demo.jpg)
-*Caption: Driver running TeleOp on the makeshift Center Stage–style arena.*
-```
-
-*(Add your own clear photos when you have them—assignment reviewers look for visual evidence of a moving robot.)*
 
 ## Installation & Usage
 
@@ -171,19 +159,7 @@ These files are meant to be pasted into **OnBot Java**, not built as a desktop a
 
 **Team context.** One programmer, five builders, one demo—not a scored competition entry. The code is scoped to what the internship demo needed: drive, place cones, and show vision.
 
-## Next Steps
-
-Ideas if the project were extended:
-
-- Close the loop: use AprilTag pose to correct autonomous heading or stop distance
-- Add a simple PID for strafe / turn consistency across battery levels
-- Fix the Auto compile nits and rename `AutoOpMode.Java` → `AutoOpMode.java`
-- Record a 1+ minute demo video (TeleOp + Auto) for this README
-- Port into a full FtcRobotController Android Studio project for versioned builds
-
-**Call to action:** Feedback and ideas are welcome. Open a [GitHub issue](https://github.com/Kpatel1013/cone-crusaders-ftc-robot/issues) on this repo, or connect on [LinkedIn](https://www.linkedin.com/in/keshavpatel13) if you’d like to discuss the design.
-
-To conclude — thanks for reading. If you’ve run FTC OnBot Java or mecanum autos before, I’d love to hear what you’d change first.
+Feedback is welcome via a [GitHub issue](https://github.com/Kpatel1013/cone-crusaders-ftc-robot/issues) or [LinkedIn](https://www.linkedin.com/in/keshavpatel13). Thanks for reading.
 
 ## License
 
